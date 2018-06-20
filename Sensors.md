@@ -1,0 +1,1 @@
+Use Hall Sensor TLE 4905
