@@ -11,7 +11,7 @@ Tachometer functions
 * average pace
 * clear trip
 
-[Pedal functions](Pedal functions)
+[Pedal functions](Pedal-functions)
 * frequency
 * trip turns 
 * total turns
