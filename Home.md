@@ -29,5 +29,7 @@ Optional future functions
 * track export 
 * transfer to pc
 
+[Sensors](Sensors)
+
 Settings for the PWM Controller
 Depending on the speed and the pedaling frequence the pwm signal for the vesc need to be between 1.2 and 2 ms .
