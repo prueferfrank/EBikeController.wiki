@@ -3,15 +3,30 @@ Welcome to the EBikeController wiki!
 Tachometer functions
 * total distance
 * total time
+* trip time
+* trip distance
 * current speed
 * average speed
+* current pace
+* average pace
+* clear trip
+
+Pedal functions
+* frequency
+* trip turns 
+* total turns
+* frequency speed ratio
 
 Some automatic functions
 * automatic trip detection
 * auto pause function
 
+Android app
+* Bluetooth communication
+
 Optional future functions
 * gps trip recording
+* track export 
 * transfer to pc
 
 Settings for the PWM Controller
