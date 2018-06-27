@@ -1,4 +1,8 @@
-Welcome to the EBikeController wiki!
+The aim of this project is to create a custom EBike controller.
+I created an EBike out of a normal bike to have a lightweighted optional electric drive. 
+Requirements:
+* optional: Most time I like to ride 100% manually. In this case I d'nt want to pull a heavy motor or battery.
+* Adjustable: Mainly I like to have a support for steep hills only. Switchable while riding.
 
 Tachometer functions
 * total distance
