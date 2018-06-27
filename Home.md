@@ -21,6 +21,8 @@ Some automatic functions
 * automatic trip detection
 * auto pause function
 
+[Settings](Settings)
+
 Android app
 * Bluetooth communication
 
