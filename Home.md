@@ -17,7 +17,7 @@ Tachometer functions
 * max pace
 * clear trip
 
-[Pedalling functions](Pedal-functions)
+[Pedalling functions](Pedalling-functions)
 * frequency
 * trip turns 
 * total turns
