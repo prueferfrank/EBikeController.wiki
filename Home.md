@@ -11,8 +11,10 @@ Tachometer functions
 * trip distance
 * current speed
 * average speed
+* max speed
 * current pace
 * average pace
+* max pace
 * clear trip
 
 [Pedal functions](Pedal-functions)
