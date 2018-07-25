@@ -1,1 +1,0 @@
-Setting the number of magnets
