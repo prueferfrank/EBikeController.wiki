@@ -9,6 +9,7 @@ folgende Sensoren werden am Rad benötigt:
 6. Controller mit Anzeige für Geschwindigkeit, etc.
 Dieser hat einen Taster um die Anzeige umzustellen 
 Einen Taster zum Bestimmen der Unterstützung ( 0, 25, 50, 75, 100 %). 
+I2c ERweiterung  (GPIO Expander)
 
 
 
