@@ -6,6 +6,11 @@ folgende Sensoren werden am Rad benötigt:
 3. Rad-Sensor
 4. Kurbelsensor
 5. Taster um den Antrieb zu oder abzuschalten.
+6. Controller mit Anzeige für Geschwindigkeit, etc.
+Dieser hat einen Taster um die Anzeige umzustellen 
+Einen Taster zum Bestimmen der Unterstützung ( 0, 25, 50, 75, 100 %)
+
+
 
 
 
