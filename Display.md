@@ -12,5 +12,5 @@ For the different types of displays I designed  some typical screen layouts. A f
 The settings page is a list of items with values. It has a header in a small font at a fix position underlined.
 
 ### Battery display
-[[https://github.com/prueferfrank/EBikeController/SettingsPage.bmp|alt=settingsPage]]
+[[https://github.com/prueferfrank/EBikeController/blob/master/SettingsPage.bmp|alt=settingsPage]]
 Top right is a small symbol for battery with a filling level.
