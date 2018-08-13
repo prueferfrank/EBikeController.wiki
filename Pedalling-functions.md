@@ -1,5 +1,5 @@
 
-Setting the number of magnets for the crank shaft 
+## Functions for pedalling
 * current cadence in rev per minute (only when pedaling)
 * min cadence in rev per minute per trip
 * max cadence in rev per minute per trip
@@ -17,3 +17,10 @@ For caclulating the current and average cadence this time is to low. I assume th
 ### Settings
 There is only one setting for this controller: 
 Number of magnets per crank turn. Default Value is 4, minimum is 1, maximum is 16.
+
+# Pages
+I see a couple of pages / subpages for the cadence.
+
+### Trip Cadence Values
+Big Font for current cadence
+Smaller Font for min/max/avg
