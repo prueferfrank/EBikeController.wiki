@@ -4,6 +4,8 @@ Requirements:
 * optional: Most time I like to ride 100% manually. In this case I d'nt want to pull a heavy motor or battery.
 * Adjustable: Mainly I like to have a support for steep hills only. Switchable while riding.
 
+
+
 Tachometer functions
 * total distance
 * total time
