@@ -13,4 +13,5 @@ The settings page is a list of items with values. It has a header in a small fon
 
 ### Battery display
 [[https://github.com/prueferfrank/EBikeController/blob/master/SettingsPage.bmp|alt=settingsPage]]
+
 Top right is a small symbol for battery with a filling level.
