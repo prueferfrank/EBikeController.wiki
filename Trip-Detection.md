@@ -11,6 +11,11 @@ The overall duration for all trips is recorded.
 ## When does a trip end
 The trip ends when neither pedaling function nor wheel movement is detected. In order not to stop the trip immediately after no signal is coming from wheel or crank a trip inactivity duration is configurable. 
 
+A first approach is to use a duration of one hour for trip detection.
+
+-- Average speed consideration: 
+- Take only those times/turns in account which are relieable; means not the first turn on start and the firswt turn after an automatically detected break.
+
 ### Additional options
 How to manually end a trip
 How to manually reset a trip
