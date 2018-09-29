@@ -5,7 +5,6 @@ Requirements:
 * Adjustable: Mainly I like to have a support for steep hills only. Switchable while riding.
 
 
-
 Tachometer functions
 * total distance
 * total time
@@ -14,9 +13,6 @@ Tachometer functions
 * current speed
 * average speed
 * max speed
-* current pace
-* average pace
-* max pace
 * clear trip
 
 [Pedalling functions](Pedalling-functions)
